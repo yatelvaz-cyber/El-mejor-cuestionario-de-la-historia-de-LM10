@@ -45,20 +45,20 @@ if (btnEnviar) {
 
     document.querySelector("form").addEventListener("submit", (e) => e.preventDefault());
 
-    reproducir("audios/preguntas.mp3");
+    reproducir("preguntas.mp3");
 
 } else if (resultado) {
     const puntos = Number(localStorage.getItem("total") ?? 0);
     resultado.textContent = `${puntos}/10`;
 
     if (puntos > 7) {
-        reproducir("audios/mayor7.mp3");
+        reproducir("mayor7.mp3");
     } else if (puntos >= 4) {
-        reproducir("audios/entre4y7.mp3");
+        reproducir("entre4y7.mp3");
     } else {
-        reproducir("audios/menor4.mp3");
+        reproducir("menor4.mp3");
     }
 
 } else {
-    reproducir("audios/inicio.mp3");
+    reproducir("inicio.mp3");
 }
