@@ -72,7 +72,7 @@ body {
     padding: 5px 10px;
     border: none;
     border-radius: 5px;
-    background-color: #ffff00;
+    background-color: #00fff2;
     color: white;
     font-size: 16px;
     cursor: pointer;
@@ -108,7 +108,7 @@ body {
 }
 
 .cuestionario legend {
-    background-color: #ffff00;
+    background-color: #159478;
     color: white;
     padding: 6px 12px;
     border-radius: 8px;
